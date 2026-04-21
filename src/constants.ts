@@ -57,4 +57,10 @@ export const BORDER_COLOR = '#000000';
 export const INDICATOR_COLOR = '#FF0000';
 export const DEFAULT_PLAYER_COLOR = '#FBBF24';
 
+export const LARGE_MAZE_SIZE = 25;
+export const OBSTACLE_COLOR = '#F59E0B';
+export const OBSTACLE_COOLDOWN_COLOR = '#9CA3AF';
+export const QUESTION_PENALTY_TIME = 5000;
+export const OBSTACLE_RADIUS = 0.3;
+
 export default LINKS;

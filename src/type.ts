@@ -20,6 +20,22 @@ export type RRef<T> = MutableRefObject<T>;
 export type KHandler<T> = KeyboardEventHandler<T>;
 export type Context = { ctx: Ctx; width: number; height: number };
 export type CallBack = (success?: boolean, message?: string) => void;
+export type QuestionCallback = (questionId: number, correct: boolean) => void;
 export interface StringMap {
   [key: string]: number;
+}
+
+export interface Question {
+  id: number;
+  question: string;
+  options: string[];
+  correctAnswer: number;
+  difficulty: 'easy' | 'medium' | 'hard';
+}
+
+export interface Obstacle {
+  position: Cord;
+  questionId: number;
+  active: boolean;
+  cooldownUntil?: number;
 }
